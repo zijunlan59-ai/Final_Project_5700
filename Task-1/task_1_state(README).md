@@ -4,8 +4,10 @@ Task 1:
 Files: 
 1. "docker-cis-r1-kdes.yaml" for output first PDF (here is from "docker-cis-v0.pdf");
 2. "docker-cis-r2-kdes.yaml" for output second PDF (here is from "docker-cis-v1.pdf");
-3. "PROMPT.md" is store prompt words;
-4. “llm_output.txt” is store function 6 output.
+3. (Optional) "docker-cis-r3-kdes.yaml" for output second PDF (here is from "docker-cis-v2.pdf")
+4. "PROMPT.md" is store prompt words;
+5. “llm_output.txt” is store function 6 output (contain output "docker-cis-v0.pdf" & "docker-cis-v1.pdf").
+6. (Optional) “llm_output11111.txt” is store output "docker-cis-v2.pdf"
 
 Code: 
 1. "task_1.ipynb" (can execute use jupyter notebook or Colab), which contains the 6 functions and their test cases functions

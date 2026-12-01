@@ -16,3 +16,13 @@ Files:
 Code: 
 
   "task_1.ipynb" (can execute use jupyter notebook or Colab), which contains the 6 functions and their test cases functions
+
+
+
+
+AI statement:
+The author(s) would like to acknowledge the use of ChatGPT, a language model developed by openAI, in the preparation of this assignment. The ChatGPT was used in the following way(s) in this assignment:
+1. read pdf (contents) method
+2. how to use the model
+3. modified prompt words
+

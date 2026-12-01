@@ -1,0 +1,3434 @@
+'## zero shot prompt':
+    '# Chapter 1 Host Configuration':
+        element1:
+            element: Linux Hosts
+            requirements:
+            - Ensure a separate partition for containers has been created
+        element2:
+            element: Docker Host Configuration
+            requirements:
+            - Audit all Docker daemon activities
+        element3:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element4:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element5:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element6:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element7:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element8:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element9:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element10:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element11:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element12:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element13:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element14:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element15:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element16:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element17:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element18:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element19:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element20:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element21:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element22:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element23:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element24:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element25:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element26:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element27:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element28:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element29:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element30:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element31:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element32:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element33:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element34:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element35:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element36:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element37:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element38:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element39:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element40:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element41:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element42:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element43:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element44:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element45:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element46:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element47:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element48:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element49:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element50:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element51:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element52:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element53:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element54:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element55:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element56:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element57:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element58:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element59:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element60:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element61:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element62:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element63:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element64:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element65:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element66:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element67:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element68:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element69:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element70:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element71:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element72:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element73:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element74:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element75:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element76:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element77:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element78:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element79:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element80:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element81:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element82:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element83:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element84:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element85:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element86:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element87:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element88:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element89:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element90:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element91:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element92:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element93:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element94:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element95:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element96:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element97:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element98:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element99:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element100:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element101:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element102:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element103:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element104:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element105:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element106:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element107:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element108:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element109:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element110:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element111:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element112:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element113:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element114:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element115:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element116:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element117:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element118:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element119:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element120:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element121:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element122:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element123:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element124:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element125:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element126:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element127:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element128:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element129:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element130:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element131:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element132:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element133:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element134:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element135:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element136:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element137:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element138:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element139:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element140:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element141:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element142:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element143:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element144:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element145:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element146:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element147:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element148:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element149:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element150:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element151:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element152:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element153:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element154:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element155:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element156:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element157:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element158:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element159:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element160:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element161:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element162:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element163:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element164:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element165:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element166:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element167:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element168:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element169:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element170:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element171:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element172:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element173:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element174:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element175:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element176:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element177:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element178:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element179:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element180:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element181:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element182:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element183:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element184:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element185:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element186:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element187:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element188:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element189:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element190:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element191:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element192:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element193:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element194:
+            element: Container Host Configuration
+            requirements:
+            - Audit all Docker files and directories
+        element195:
+            element: Container Host Configuration
+    '# Chapter 2 Docker daemon configuration':
+        element196:
+            element1: Establish and Maintain a Secure Configuration Process
+            requirements:
+            - Establish and maintain a secure configuration process for enterprise
+                assets (end-user devices, non-computing/IoT devices, and servers)
+            - Establish and maintain a secure configuration process for software (operating
+                systems and applications)
+            - Establish and maintain a secure configuration process for enterprise
+                assets and software
+        element197:
+            element2: Ensure Network Traffic is Restricted Between Containers on the
+                Default Bridge
+            requirements:
+            - Ensure network traffic is restricted between containers on the default
+                bridge
+            - Ensure network traffic is restricted between containers on the default
+                bridge
+        element198:
+            element3: Ensure Docker is Allowed to Make Changes to iptables
+            requirements:
+            - Ensure Docker is allowed to make changes to iptables
+            - Ensure Docker is allowed to make changes to iptables
+        element199:
+            element4: Ensure Securely Manage Network Infrastructure
+            requirements:
+            - Ensure securely manage network infrastructure
+        element200:
+            element5: Ensure Userland Proxy is Disabled
+            requirements:
+            - Ensure userland proxy is disabled
+        element201:
+            element6: Ensure Only Approved Ports, Protocols and Services are Implemented
+                in Production
+            requirements:
+            - Ensure only approved ports, protocols and services are implemented in
+                production
+        element202:
+            element7: Ensure Experimental Features are Not Implemented in Production
+            requirements:
+            - Ensure experimental features are not implemented in production
+        element203:
+            element8: Ensure that a daemon-wide custom seccomp profile is applied
+                if appropriate
+            requirements:
+            - Ensure that a daemon-wide custom seccomp profile is applied if appropriate
+        element204:
+            element9: Ensure that a daemon-wide secure design principles are applied
+            requirements:
+            - Ensure that a daemon-wide secure design principles are applied
+        element205:
+            element10: Ensure that a daemon-wide custom seccomp profile is applied
+                if appropriate
+            requirements:
+            - Ensure that a daemon-wide custom seccomp profile is applied if appropriate
+    '# Chapter 3 Docker daemon configuration files':
+        element206:
+            element1: Docker daemon configuration files
+            requirements:
+            - Ensure that docker.service file ownership is set to root:root (Automated)
+    '# Chapter 4 Container Images and Build File Configuration':
+        element207:
+            element1: User for the container
+        element208:
+            element2: Profile Applicability
+        element209:
+            element3: USER <username or ID>
+        element210:
+            element4: Account Management
+        element211:
+            element5: Version Control
+        element212:
+            element6: IG 1 IG 2 IG 3
+        element213:
+            element7: Container Base Images and Build Files
+        element214:
+            element8: Ensure that unnecessary packages are not installed in the container
+        element215:
+            element9: Maintain secure images
+        element216:
+            element10: Ensure that HEALTHCHECK instructions have been added to container
+                images
+        element217:
+            element11: Restrict Administrator Privileges to Dedicated Administrator
+                Accounts
+        element218:
+            element12: Ensure only verified packages are installed
+        element219:
+            element13: Ensure all signed artifacts are validated
+        element220:
+            element14: Ensure only currently supported software is designated as authorized
+        element221:
+            element15: Validate Artifact Signatures
+        element222:
+            element16: Ensure only currently supported software is designated as authorized
+        element223:
+            element17: Utilize Application Whitelisting
+        element224:
+            element18: Maintain secure images
+        element225:
+            element19: Ensure that secrets are not stored in Dockerfiles
+        element226:
+            element20: Ensure only currently supported software is designated as authorized
+    '# Chapter 5 Container Runtime Configuration':
+        element227:
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - Version
+        - Control
+        - null
+    '# Chapter 6 Docker Security Operations':
+        element228:
+            element1: Docker System Prune
+            requirements:
+            - removes all exited containers as well as all images and volumes that
+                are not referenced by running containers.
+            - would result in needing to reload the images to the host.
+            - You should keep only the images that you actually need and establish
+                a workflow to remove old or stale images from the host.
+            - Additionally, you should use features such as pull-by-digest to get
+                specific images from the registry.
+            - You can follow the steps below to find unused images on the system so
+                they can be deleted.
+            - 'Step 1 Make a list of all image IDs that are currently instantiated
+                by executing the command below: docker images --quiet | xargs docker
+                inspect --format ''{{ .Id }}: Image={{.Config.Image }}'' '
+            - 'Step 2: List all the images present on the system by executing the
+                command below: docker images'
+            - 'Step 3: Compare the list of image IDs created from Step 1 and Step
+                2 and look for images that are currently not in use. If any unused
+                or old images are found, discuss with the system administrator the
+                need to keep such images on the system. If images are no longer needed
+                they should be deleted.'
+            - 'Default Value: Images and layered filesystems remain accessible on
+                the host until the administrator removes all tags that refer to those
+                images or layers.'
+        element229:
+            element2: Container Sprawl
+            requirements:
+            - The flexibility of containers makes it easy to run multiple instances
+                of applications and therefore indirectly leads to Docker images that
+                can exist at varying security patch levels.
+            - Having more than just an essential number of containers on a particular
+                host makes the system vulnerable to mishandling, misconfiguration
+                and fragmentation.
+            - You should retain containers that are actively in use, and delete ones
+                which are no longer needed.
+            - 'You should periodically check your container inventory on each host
+                and clean up containers which are not in active use with the command
+                below: docker container prune'
+        element230:
+            element3: Secure Configuration of Enterprise Assets and Software
+            requirements:
+            - Establish and maintain the secure configuration of enterprise assets
+                (end-user devices, including portable and mobile; network devices;
+                non-computing/IoT devices; and servers).
+    '# Chapter 7 Docker Swarm Configuration':
+        element231:
+            element1: Ensure that the minimum number of manager nodes have been created
+                in a swarm (Manual)
+            requirements:
+            - Minimum number of manager nodes have been created in a swarm.
+            - Manual creation of manager nodes.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes is created
+                in a swarm.
+            - Ensure that the minimum number of required manager nodes
+'## few shot prompt':
+    '# Chapter 1 Host Configuration':
+        element1:
+            name: Docker Socket File Ownership
+            requirements:
+            - 3.15 Set the Docker socket file ownership to root:docker.
+            - 'Profile Applicability: All Docker containers and data should be owned
+                by root.'
+            - 'Rationale: Docker depends on /var/lib/docker as the default directory.'
+            - 'Impact: None.'
+            - 'Audit: Verify that the Docker socket file ownership is set to root.'
+            - 'Remediation: Remove any untrusted users from the docker group.'
+            - 'Default Value: None'
+            references:
+            - 1. https://www.projectatomic.io/docs/docker-storage-recommendation/
+            - 2. https://docs.docker.com/storage/
+            - 3. https://access.redhat.com/documentation/en- us/red_hat_enterprise_linux/8/html/system_design_guide/auditing-the-
+                system_system-design-guide
+            - 4. https://access.redhat.com/documentation/en- us/red_hat_enterprise_linux/8/html/system_design_guide/auditing-the-
+                system_system-design-guide
+            - 5. https://docs.docker.com/engine/daemon/#daemon-data-directory
+            - 6. https://docs.docker.com/engine/commandline/dockerd/#daemon-configuration-file
+            - 7. https://docs.docker.com/engine/release-notes/
+            - 8.5 Collect Detailed Audit Logs
+            controls:
+            - Ensure that the Docker daemon runs with root privileges.
+            - Ensure that the Docker socket file ownership is set to root.
+            - Audit all Docker daemon activities.
+            - Audit all Docker files and directories.
+            - Audit all Docker files and directories.
+            version: '8.5'
+            segmentDataProcessingAndStorageBasedOnSensitivity: v7
+            control: v7
+            IG1IG2IG3: v8
+            collectDetailedAuditLogs: v7
+    '# Chapter 2 Docker daemon configuration':
+        element2:
+        -   name: Establish and Maintain a Secure Configuration Process
+            requirements:
+            - Establish and maintain a secure configuration process for enterprise
+                assets (Manual)
+            - Establish and maintain a secure configuration process for enterprise
+                assets (end-user devices, including portable and mobile, non-computing/IoT
+                devices, and servers)
+            - Establish and maintain a secure configuration process for enterprise
+                assets (servers)
+            - Establish and maintain a secure configuration process for enterprise
+                assets (cloud containers)
+        -   name: Ensure Network Traffic is Restricted Between Containers
+            requirements:
+            - Ensure network traffic is restricted between containers on the default
+                bridge (Manual)
+            - Ensure network traffic is restricted between containers on the default
+                bridge (v7)
+            - Ensure network traffic is restricted between containers on the default
+                bridge (v7)
+        -   name: Ensure Logging Level is Set to 'info'
+            requirements:
+            - Ensure that logging level is set to 'info' (Manual)
+            - Ensure that logging level is set to 'info' (v7)
+        -   name: Ensure Docker is Allowed to Make Changes to iptables
+            requirements:
+            - Ensure Docker is allowed to make changes to iptables (Manual)
+            - Ensure Docker is allowed to make changes to iptables (v7)
+        -   name: Ensure User Namespace Support is Enabled
+            requirements:
+            - Ensure user namespace support is enabled (Manual)
+            - Ensure user namespace support is enabled (v7)
+        -   name: Ensure Secure Management of Network Ports
+            requirements:
+            - Ensure secure management of network ports (Manual)
+            - Ensure secure management of network ports (v7)
+        -   name: Ensure Access Control for Docker Client Commands
+            requirements:
+            - Ensure access control for Docker client commands (Manual)
+            - Ensure access control for Docker client commands (v7)
+        -   name: Ensure a Daemon-Wide Custom Seccomp Profile is Applied
+            requirements:
+            - Ensure a daemon-wide custom seccomp profile is applied (Manual)
+            - Ensure a daemon-wide custom seccomp profile is applied (v7)
+        -   name: Ensure a Daemon-Wide Unnecessary Service is Disabled
+            requirements:
+            - Ensure a daemon-wide unnecessary service is disabled (Manual)
+            - Ensure a daemon-wide unnecessary service is disabled (v7)
+        -   name: Ensure Experimental Features are Not Implemented in Production
+            requirements:
+            - Ensure experimental features are not implemented in production (Manual)
+            - Ensure experimental features are not implemented in production (v7)
+    '# Chapter 3 Docker daemon configuration files':
+        element3:
+        -   Version: v8
+            IG: 1
+            Control: Restrict Administrator Privileges to Dedicated Administrator
+                Accounts
+            Rationale: To ensure that the Docker daemon is protected from unauthorized
+                access.
+            Impact: None
+            Audit: You should execute the command below to verify that the Docker
+                socket file has
+    '# Chapter 4 Container Images and Build File Configuration':
+        element4:
+        -   name: Ensure that HEALTHCHECK instructions have been added to container
+                images
+            requirements:
+            - Ensure that a user for the container has been created (Manual)
+            - Ensure that COPY is used instead of ADD in Dockerfiles
+            - Ensure that unnecessary packages are not installed in the container
+                (Manual)
+            - Ensure that secrets are not stored in Dockerfiles
+            - Ensure only currently supported software is designated as authorized
+                in the software inventory for enterprise assets
+            - Validate artifacts signatures before uploading to the package registry
+        -   name: Maintain Secure Images
+            requirements:
+            - You should ensure that unnecessary software is not installed in Dockerfiles
+            - You should verify the authenticity of software packages before uploading
+                to the package registry
+            - You should validate artifacts signatures before uploading to the package
+                registry
+        -   name: Ensure only verified packages are installed
+            requirements:
+            - Validate artifacts signatures before uploading to the package registry
+        -   name: Ensure that only currently supported software is designated as authorized
+            requirements:
+            - Review the software list to verify software support at least monthly,
+                or more frequently
+        -   name: Validate artifacts signatures before uploading to the package registry
+            requirements:
+            - Validate artifacts signatures before uploading to the package registry
+        -   name: Ensure that only currently supported software is designated as authorized
+            requirements:
+            - Review the software list to verify software support at least monthly,
+                or more frequently
+    '# Chapter 5 Container Runtime Configuration':
+        element5:
+            name: Docker Socket File Ownership
+            requirements:
+            - Set the Docker socket file ownership to root:docker.
+            - Set the Docker socket file permissions to 660 or more restrictively.
+            description: Ensure the Docker socket file is owned by root and the Docker
+                group.
+            tags:
+            - Docker
+            - Security
+            references:
+            - 1. https://docs.docker.com/engine/security/docker-socket-file-permissions/
+            - 2. https://docs.docker.com/engine/reference/run/
+            - 3. https://docs.docker.com/engine/reference/commandline/run/
+        element6:
+        - Version
+        - Control
+        - IG 1 IG 2 IG 3
+        - v8
+    '# Chapter 6 Docker Security Operations':
+        element7:
+            name: Docker socket file
+            requirements:
+            - 3.15 Set the Docker socket file ownership to root:docker.
+            - 3.16 Set the Docker socket file permissions to 660 or more restrictively.
+        element8:
+            name: Dockerfile instructions
+            requirements:
+            - 4.9 Use COPY instead of ADD in Dockerfiles.
+        element9:
+            name: Dockerfile secrets
+            requirements:
+            - 4.10 Do not store secrets in Dockerfiles.
+        element10:
+            name: Image sprawl is avoided (Manual)
+            requirements:
+            - "Profile Applicability: \u2022 Level 1 - Docker - Linux"
+            - 'Rationale: You should not keep a large number of containers on the
+                same host.  The flexibility of containers makes it easy to run multiple
+                instances of applications and therefore indirectly leads to Docker
+                images that can exist at varying security patch levels. It also means
+                that you are consuming host resources that otherwise could have been
+                used for running ''useful'' containers. Having more than just an essential
+                number of containers on a particular host makes the system vulnerable
+                to mishandling, misconfiguration and fragmentation. You should therefore
+                retain containers that are actively in use, and delete ones which
+                are no longer needed.'
+            - 'Audit: Find the total number of containers you have on the host: docker
+                info --format ''{{ .Containers }}''  Execute the commands below to
+                find the total number of containers that are actually running or in
+                the stopped state on the host.  docker info --format ''{{ .ContainersStopped
+                }}'' docker info --format ''{{ .ContainersRunning }}'''
+        element11:
+            name: Container sprawl is avoided (Manual)
+            requirements:
+            - 'You should periodically check your container inventory on each host
+                and clean up containers which are not in active use with the command
+                below: docker container prune'
+        element12:
+            name: Ensure that container sprawl is avoided (Manual)
+            requirements:
+            - By default, Docker does not restrict the number of containers you may
+                have on a host.
+    '# Chapter 7 Docker Swarm Configuration':
+        element13:
+            name: Ensure that the minimum number of manager nodes have been created
+                in a swarm
+            requirements:
+            - 'Manual: Ensure that the minimum number of required manager nodes is
+                created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+            - 'Profile Applicability: You should ensure that the minimum number of
+                required manager nodes is created in a swarm.'
+'## chain of thought prompt':
+    '# Chapter 1 Host Configuration':
+        element1:
+            element: Host Configuration
+            requirements:
+            - Ensure a separate partition for containers has been created
+            - Ensure only trusted users are allowed to control Docker daemon
+            - Audit all Docker files and directories
+            - Harden the container host
+            - Use standard, industry-recommended hardening configuration templates
+                for application infrastructure
+        element2:
+            element: Docker Configuration
+            requirements:
+            - Ensure the Docker version is up to date
+            - Use up-to-date and trusted third-party software components
+        element3:
+            element: File Integrity Monitoring
+            requirements:
+            - Ensure that the host specific security guidelines are followed
+        element4:
+            element: Container Host Hardening
+            requirements:
+            - Harden the container host to mitigate host security misconfiguration
+        element5:
+            element: Docker File Hardening
+            requirements:
+            - Keep a tab on these product updates and upgrade as frequently as possible
+                in line with the general IT security policy of your organization
+        element6:
+            element: Mobile Device, Laptops, Workstations and Servers
+            requirements:
+            - Secure Configuration for Hardware and Software on Mobile Devices, Laptops,
+                Workstations and Servers
+        element7:
+            element: Docker Version
+            requirements:
+            - Frequent releases for Docker are issued which address security vulnerabilities,
+                resolve product bugs and bring in new functionality
+        element8:
+            element: Security Controls
+            requirements:
+            - Use standard, industry-recommended hardening configuration templates
+                for application infrastructure
+            - Use up-to-date and trusted third-party software components
+            - Continuous Vulnerability Management
+    '# Chapter 2 Docker daemon configuration':
+        element9:
+            element1: Establish and Maintain a Secure Configuration Process
+            requirements:
+            - Establish and maintain a secure configuration process for enterprise
+                assets (Manual)
+            - Establish and maintain a secure configuration process for enterprise
+                assets and software (end-user devices, including portable and mobile,
+                non-computing/IoT devices, and servers)
+            - Establish and maintain a secure configuration process for enterprise
+                assets and software (e.g., operating systems and applications)
+        element10:
+            element2: Ensure Network Traffic is Restricted Between Containers on the
+                Default Bridge (Manual)
+            requirements:
+            - Ensure network traffic is restricted between containers on the default
+                bridge (Manual)
+            - Ensure network traffic is restricted between containers on the default
+                bridge (Manual)
+        element11:
+            element3: Ensure Network Ports, Protocols and Services are Running
+            requirements:
+            - Ensure network ports, protocols and services are running on a system
+                with validated business needs (Manual)
+            - Ensure network ports, protocols and services are running on a system
+                with validated business needs (Manual)
+        element12:
+            element4: Ensure Docker is Allowed to Make Changes to iptables
+            requirements:
+            - Ensure Docker is allowed to make changes to iptables (Manual)
+            - Ensure Docker is allowed to make changes to iptables (Manual)
+        element13:
+            element5: Ensure User Namespace Support is Enabled
+            requirements:
+            - Ensure user namespace support is enabled (Manual)
+            - Ensure user namespace support is enabled (Manual)
+        element14:
+            element6: Ensure Secure Management of Network Infrastructure
+            requirements:
+            - Ensure secure management of network infrastructure (Manual)
+            - Ensure secure management of network infrastructure (Manual)
+        element15:
+            element7: Ensure a Daemon-Wide Custom Seccomp Profile is Applied
+            requirements:
+            - Ensure a daemon-wide custom seccomp profile is applied (Manual)
+            - Ensure a daemon-wide custom seccomp profile is applied (Manual)
+        element16:
+            element8: Ensure a Daemon-Wide Unnecessary Service is Disabled
+            requirements:
+            - Ensure a daemon-wide unnecessary service is disabled (Manual)
+            - Ensure a daemon-wide unnecessary service is disabled (Manual)
+        element17:
+            element9: Ensure a Daemon-Wide Custom Seccomp Profile is Applied
+            requirements:
+            - Ensure a daemon-wide custom seccomp profile is applied (Manual)
+            - Ensure a daemon-wide custom seccomp profile is applied (Manual)
+        element18:
+            element10: Ensure a Daemon-Wide Unnecessary Service is Disabled
+            requirements:
+            - Ensure a daemon-wide unnecessary service is disabled (Manual)
+            - Ensure a daemon-wide unnecessary service is disabled (Manual)
+        element19:
+            element11: Ensure a Daemon-Wide Custom Seccomp Profile is Applied
+            requirements:
+            - Ensure a daemon-wide custom seccomp profile is applied (Manual)
+            - Ensure a daemon-wide custom seccomp profile is applied (Manual)
+        element20:
+            element12: Ensure a Daemon-Wide Unnecessary Service is Disabled
+            requirements:
+            - Ensure a daemon-wide unnecessary service is disabled (Manual)
+            - Ensure a daemon-wide unnecessary service is disabled (Manual)
+        element21:
+            element13: Ensure a Daemon-Wide Custom Seccomp Profile is Applied
+            requirements:
+            - Ensure a daemon-wide custom seccomp profile is applied (Manual)
+            - Ensure a daemon-wide custom seccomp profile is applied (Manual)
+        element22:
+            element14: Ensure a Daemon-Wide Unnecessary Service is Disabled
+            requirements:
+            - Ensure a daemon-wide unnecessary service is disabled (Manual)
+            - Ensure a daemon-wide unnecessary service is disabled (Manual)
+        element23:
+            element15: Ensure a Daemon-Wide Custom Seccomp Profile is Applied
+            requirements:
+            - Ensure a daemon-wide custom seccomp profile is applied (Manual)
+            - Ensure a daemon-wide custom seccomp profile is applied (Manual)
+        element24:
+            element16: Ensure a Daemon-Wide Unnecessary Service is Disabled
+            requirements:
+            - Ensure a daemon-wide unnecessary service is disabled (Manual)
+            - Ensure a daemon-wide unnecessary service is disabled (Manual)
+    '# Chapter 3 Docker daemon configuration files':
+        element25:
+            element1: Docker daemon configuration files
+            requirements:
+            - Ensure that docker.service file ownership is set to root:root (Automated)
+            -   Profile Applicability:
+                - Level 1 - Docker - Linux
+                - Ensure that docker.service file permissions are set to 644 or more
+                    restrictively (Automated)
+            - Ensure that the docker.socket file ownership is set to root:root (Automated)
+            -   Profile Applicability:
+                - Level 1 - Docker - Linux
+                - Ensure that the docker.socket file permissions are set to 660 or
+                    more restrictively (Automated)
+            -   Profile Applicability:
+                - Level 1 - Docker - Linux
+                - Ensure that the Docker server certificate file permissions are set
+                    to 444 or more restrictively (Automated)
+            -   Profile Applicability:
+                - Level 1 - Docker - Linux
+                - Ensure that the Docker socket file permissions are set to 660 or
+                    more restrictively (Automated)
+            -   Profile Applicability:
+                - Level 1 - Docker - Linux
+                - Ensure that the Docker containerd socket file permissions are set
+                    to 660 or more restrictively (Automated)
+            -   Profile Applicability:
+                - Level 1 - Docker - Linux
+                - Ensure that the Docker server certificate key file permissions are
+                    set to 644 or more restrictively (Automated)
+            -   Profile Applicability:
+                - Level 1 - Docker - Linux
+                - Ensure that the Docker socket file permissions are set to 660 or
+                    more restrictively (Automated)
+            -   Profile Applicability:
+                - Level 1 - Docker - Linux
+                - Ensure that the Docker server certificate file permissions are set
+                    to 444 or more restrictively (Automated)
+            -   Profile Applicability:
+                - Level 1 - Docker - Linux
+                - Ensure that the Docker containerd socket file permissions are set
+                    to 660 or more restrictively (Automated)
+            -   Profile Applicability:
+                - Level 1 - Docker - Linux
+                - Ensure that the Docker server certificate key file permissions are
+                    set to 644 or more restrictively (Automated)
+            -   Profile Applicability:
+                - Level 1 - Docker - Linux
+                - Ensure that the Docker socket file permissions are set to 660 or
+                    more restrictively (Automated)
+            -   Profile Applicability:
+                - Level 1 - Docker - Linux
+                - Ensure that the Docker containerd socket file permissions are set
+                    to 660 or more restrictively (Automated)
+        element26:
+            element2: Docker daemon configuration files
+            requirements:
+            - Ensure that /etc/docker/daemon.json file permissions are set to 644
+                or more restrictively (Automated)
+            -   Profile Applicability:
+                - Level 1 - Docker - Linux
+                - Ensure that the Docker server certificate key file permissions are
+                    set to 644 or more restrictively (Automated)
+            -   Profile Applicability:
+                - Level 1 - Docker - Linux
+                - Ensure that the Docker containerd socket file permissions are set
+                    to 660 or more restrictively (Automated)
+            -   Profile Applicability:
+                - Level 1 - Docker - Linux
+                - Ensure that the Docker server certificate file permissions are set
+                    to 444 or more restrictively (Automated)
+            -   Profile Applicability:
+                - Level 1 - Docker - Linux
+                - Ensure that the Docker socket file permissions are set to 660 or
+                    more restrictively (Automated)
+            -   Profile Applicability:
+                - Level 1 - Docker - Linux
+                - Ensure that the Docker containerd socket file permissions are set
+                    to 660 or more restrictively (Automated)
+        element27:
+            element3: Docker daemon configuration files
+            requirements:
+            - Ensure that /etc/docker/daemon.json file permissions are set to 644
+                or more restrictively (Automated)
+        element28:
+            element4: Docker server certificate file
+            requirements:
+            - Ensure that the Docker server certificate file permissions are set to
+                444 or more restrictively (Automated)
+        element29:
+            element5: Docker server certificate key file
+            requirements:
+            - Ensure that the Docker server certificate key file permissions are set
+                to 644 or more restrictively (Automated)
+        element30:
+            element6: Docker daemon configuration files
+            requirements:
+            - Ensure that /etc/docker/daemon.json file permissions are set to 644
+                or more restrictively (Automated)
+        element31:
+            element7: Docker containerd socket file
+            requirements:
+            - Ensure that the Docker containerd socket file permissions are set to
+                660 or more restrictively (Automated)
+        element32:
+            element8: Docker containerd socket file
+            requirements:
+            - Ensure that the Docker containerd socket file permissions are set to
+                660 or more restrictively (Automated)
+        element33:
+            element9: Docker daemon configuration files
+            requirements:
+            - Ensure that /etc/docker/daemon.json file permissions are set to 644
+                or more restrictively (Automated)
+        element34:
+            element10: Docker server certificate file
+            requirements:
+            - Ensure that the Docker server certificate file permissions are set to
+                444 or more restrictively (Automated)
+        element35:
+            element11: Docker server certificate key file
+            requirements:
+            - Ensure that the Docker server certificate key file permissions are set
+                to 644 or more restrictively (Automated)
+        element36:
+            element12: Docker daemon configuration files
+            requirements:
+            - Ensure that /etc/docker/daemon.json file permissions are set to 644
+                or more restrictively (Automated)
+        element37:
+            element13: Docker containerd socket file
+            requirements:
+            - Ensure that the Docker containerd socket file permissions are set to
+                660 or more restrictively (Automated)
+        element38:
+            element14: Docker containerd socket file
+            requirements:
+            - Ensure that the Docker containerd socket file permissions are set to
+                660 or more restrictively (Automated)
+        element39:
+            element15: Docker daemon configuration files
+            requirements:
+            - Ensure that /etc/docker/daemon.json file permissions are set to 644
+                or more restrictively (Automated)
+        element40:
+            element16: Docker server certificate key file
+            requirements:
+            - Ensure that the Docker server certificate key file permissions are set
+                to 644 or more restrictively (Automated)
+        element41:
+            element17: Docker server certificate file
+            requirements:
+            - Ensure that the Docker server certificate file permissions are set to
+                644 or more restrictively (Automated)
+        element42:
+            element18: Docker containerd socket file
+            requirements:
+            - Ensure that the Docker containerd socket file permissions are set to
+                660 or more restrictively (Automated)
+        element43:
+            element19: Docker containerd socket file
+            requirements:
+            - Ensure that the Docker containerd socket file permissions are set to
+                660 or more restrictively (Automated)
+        element44:
+            element20: Docker daemon configuration files
+            requirements:
+            - Ensure that /etc/docker/daemon.json file permissions are set to 644
+                or more restrictively (Automated)
+    '# Chapter 4 Container Images and Build File Configuration':
+        element45:
+            element1: Container base images and build files govern the fundamentals
+                of how a container instance from a particular image would behave.
+        element46:
+            element2: Ensure that unnecessary packages are not installed in the container
+                (Manual)
+        element47:
+            element3: Ensure that healthchecks are executed against running containers.
+        element48:
+            element4: Ensure that CAPTCHA is enabled in the Dockerfile
+        element49:
+            element5: Ensure that secrets are not stored in Dockerfiles
+        element50:
+            element6: Ensure only currently supported software is designated as authorized
+                in the software inventory for enterprise assets.
+        element51:
+            element7: Validate artifacts signatures before uploading to the package
+                registry.
+        element52:
+            element8: Utilize application whitelisting technology on all assets to
+                ensure that only authorized software executes and all unauthorized
+                software is blocked from executing on assets.
+        element53:
+            element9: Ensure that only currently supported software is designated
+                as authorized in the software inventory for enterprise assets.
+    '# Chapter 5 Container Runtime Configuration':
+        element54: Container Runtime Configuration
+        element55:
+        - Ensure swarm mode is not enabled
+        - Ensure only approved ports, protocols and services are running
+        - Ensure privileged ports are not used
+        - Ensure memory usage for containers is limited
+        - "Ensure host\u2019s network namespace is not shared"
+        - "Ensure the host\u2019s process namespace is not shared"
+        - Ensure the Docker socket is not mounted inside any containers
+        - Ensure the default ulimit is overwritten at runtime
+        - "Ensure that the host\u2019s network devices are not exposed"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - Ensure that the Docker socket is not mounted inside any containers
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - "Ensure that the host\u2019s user namespaces are not shared"
+        - Ensure
+    '# Chapter 7 Docker Swarm Configuration':
+        element56:
+            element1, element2, and so on:
+            - Ensure that the minimum number of manager nodes have been created in
+                a swarm (Manual)
+            - Establish and maintain the secure configuration of enterprise assets
+                (end-user devices, including portable and mobile; network devices;
+                non-computing/IoT devices; and servers) and software.
+            - Ensure that swarm services are bound to a specific host
+            - Ensure that swarm services are bound to a specific host
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker swarm overlay networks are encrypted (Manual)
+            - Ensure that all Docker

@@ -1,3 +1,7 @@
 
 task2
+
+file: "compare_names.txt" for compare two file names (function 2); 
+      "compare_compare_requirements.txt" for compare two file names with its requirements (function 3)
+
 code: task_2.ipynb

@@ -1,7 +1,7 @@
 
 Task2
 
-Files: 
+Files (all compare between "docker-cis-r0.pdf" and "docker-cis-r1.pdf"): 
 1. "compare_names.txt" for compare two file names (function 2);
 2. "compare_requirements.txt" for compare two file names with its requirements (function 3)
 

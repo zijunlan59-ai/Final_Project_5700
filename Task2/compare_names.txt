@@ -3,24 +3,44 @@
 
 ## zero shot prompt:
     chapter 1:
-        Container Configuration; Hardware and Software; Security Controls; 
+        Container Configuration;
+        Hardware and Software;
+        Security Controls;
 
-    chapter 1:
+
+    chapter 2:
         NO DIFFERENCES IN REGARDS TO ELEMENT NAMES
 
-    chapter 1:
-        Docker daemon configuration files; docker.service file ownership; 
+    chapter 3:
+        Docker daemon configuration files;
+        docker.service file ownership;
 
-    chapter 1:
-        Ensure only currently supported packages are installed; Ensure only currently supported scripts are allowed to execute; Ensure only currently supported software is allowed to execute; Ensure only trusted base images are used; Ensure only verified packages are installed; Ensure that HEALTHCHECK instructions have been added to container images; Ensure that packages are verified; Ensure that secrets are not stored in Dockerfiles; Restrict Administrator Privileges to Dedicated Administrator Accounts; Utilize Application Whitelisting; Validate Artifact Signatures; 
 
-    chapter 1:
+    chapter 4:
+        Ensure only currently supported packages are installed;
+        Ensure only currently supported scripts are allowed to execute;
+        Ensure only currently supported software is allowed to execute;
+        Ensure only trusted base images are used;
+        Ensure only verified packages are installed;
+        Ensure that HEALTHCHECK instructions have been added to container images;
+        Ensure that packages are verified;
+        Ensure that secrets are not stored in Dockerfiles;
+        Restrict Administrator Privileges to Dedicated Administrator Accounts;
+        Utilize Application Whitelisting;
+        Validate Artifact Signatures;
+
+
+    chapter 5:
         NO DIFFERENCES IN REGARDS TO ELEMENT NAMES
 
-    chapter 1:
-        Container Sprawl; Docker System Prune; Image sprawl is avoided; Secure Configuration of Enterprise Assets and Software; 
+    chapter 6:
+        Container Sprawl;
+        Docker System Prune;
+        Image sprawl is avoided;
+        Secure Configuration of Enterprise Assets and Software;
 
-    chapter 1:
+
+    chapter 7:
         NO DIFFERENCES IN REGARDS TO ELEMENT NAMES
 
 
@@ -28,24 +48,52 @@
 
 ## few shot prompt:
     chapter 1:
-        Container Host Configuration; Container Host Hardening; Continuous Vulnerability Management; Docker Version; Linux Hardening; Mobile Device, Laptops, Workstations and Servers; Security Controls; Third-Party Software Components; Version Management; 
+        Container Host Configuration;
+        Container Host Hardening;
+        Continuous Vulnerability Management;
+        Docker Version;
+        Linux Hardening;
+        Mobile Device, Laptops, Workstations and Servers;
+        Security Controls;
+        Third-Party Software Components;
+        Version Management;
 
-    chapter 1:
-        Ensure the Docker daemon is allowed to make changes to iptables; Ensure the Docker daemon is allowed to make changes to the default network bridge; Ensure the logging level is set to info; 
 
-    chapter 1:
-        /containerd.sock; /containerd.sock chmod; /containerd.sock permissions; /containerd.sock stat; /etc/docker directory file permissions; /etc/docker directory ownership; /etc/sysconfig/docker directory file permissions; /etc/sysconfig/docker file ownership; /run/containerd/containerd.sock chmod; /run/containerd/containerd.sock permissions; /run/containerd/containerd.sock stat; Docker daemon configuration files; docker.service file ownership; docker.socket file permissions; 
+    chapter 2:
+        Ensure the Docker daemon is allowed to make changes to iptables;
+        Ensure the Docker daemon is allowed to make changes to the default network bridge;
+        Ensure the logging level is set to info;
 
-    chapter 1:
+
+    chapter 3:
+        /containerd.sock;
+        /containerd.sock chmod;
+        /containerd.sock permissions;
+        /containerd.sock stat;
+        /etc/docker directory file permissions;
+        /etc/docker directory ownership;
+        /etc/sysconfig/docker directory file permissions;
+        /etc/sysconfig/docker file ownership;
+        /run/containerd/containerd.sock chmod;
+        /run/containerd/containerd.sock permissions;
+        /run/containerd/containerd.sock stat;
+        Docker daemon configuration files;
+        docker.service file ownership;
+        docker.socket file permissions;
+
+
+    chapter 4:
         NO DIFFERENCES IN REGARDS TO ELEMENT NAMES
 
-    chapter 1:
+    chapter 5:
         NO DIFFERENCES IN REGARDS TO ELEMENT NAMES
 
-    chapter 1:
-        Ensure that container sprawl is avoided (Manual); Segment data processing and storage based on the sensitivity of the data.; 
+    chapter 6:
+        Ensure that container sprawl is avoided (Manual);
+        Segment data processing and storage based on the sensitivity of the data.;
 
-    chapter 1:
+
+    chapter 7:
         NO DIFFERENCES IN REGARDS TO ELEMENT NAMES
 
 
@@ -53,20 +101,25 @@
 
 ## chain of thought prompt:
     chapter 1:
-        CIS Controls; Docker File Hardening; Security Benchmarks; Security Controls; 
+        CIS Controls;
+        Docker File Hardening;
+        Security Benchmarks;
+        Security Controls;
 
-    chapter 1:
+
+    chapter 2:
         NO DIFFERENCES IN REGARDS TO ELEMENT NAMES
 
-    chapter 1:
-        Docker daemon configuration files; 
+    chapter 3:
+        Docker daemon configuration files;
 
-    chapter 1:
+
+    chapter 4:
         NO DIFFERENCES IN REGARDS TO ELEMENT NAMES
 
-    chapter 1:
+    chapter 5:
         NO DIFFERENCES IN REGARDS TO ELEMENT NAMES
 
-    chapter 1:
+    chapter 6:
         NO DIFFERENCES IN REGARDS TO ELEMENT NAMES
 
